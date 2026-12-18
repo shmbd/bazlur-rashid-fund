@@ -1,10 +1,12 @@
 {
+  "totalGoal": 2000000,
   "localRaised": 200000,
   "gfmRaised": 100,
   "gfmCurr": "AUD",
   "fxRate": 78,
-  "session": 1,
-  "daysLeft": 21,
-  "showProgress": true,
-  "updatedAt": "19 Dec 2026"
+  "usdRate": 124.6,
+  "campaignEndDate": "2027-01-18",
+  "updatedAt": "19 Dec 2026",
+  "latestUpdate": "Initial BDT 2,00,000 raised by Batch H-23 batchmates. 1-month campaign ongoing.",
+  "latestUpdateBn": "ব্যাচ H-23 বন্ধুদের থেকে প্রাথমিকভাবে ২,০০,০০০ টাকা সংগৃহীত হয়েছে। ১ মাসের ক্যাম্পেইন চলছে।"
 }
