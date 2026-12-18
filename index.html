@@ -1,0 +1,1283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Together We Can Fight Cancer — MD. BAZLUR RASHID</title>
+  <meta name="description" content="Urgent medical appeal for MD. BAZLUR RASHID (Age 72), father of Imam Mahadi Hasan (Batch H-23). Family already spent 60+ Lakh BDT. Help fund remaining liver cancer treatment sessions via Bank, bKash, or GoFundMe." />
+
+  <!-- Open Graph / WhatsApp / Facebook / LinkedIn Link Preview -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://shmbd.github.io/bazlur-rashid-fund/" />
+  <meta property="og:title" content="Together We Can Fight Cancer — MD. BAZLUR RASHID (Age 72)" />
+  <meta property="og:description" content="Family already spent 60+ Lakh BDT. Support remaining liver cancer treatment sessions (Target: BDT 20 Lakh). 1-click Bank, bKash & GoFundMe inside." />
+  <meta property="og:image" content="https://shmbd.github.io/bazlur-rashid-fund/og-poster.jpg" />
+  <meta property="og:image:width" content="1280" />
+  <meta property="og:image:height" content="1280" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Together We Can Fight Cancer — MD. BAZLUR RASHID" />
+  <meta name="twitter:description" content="Help Md. Bazlur Rashid (Age 72) complete liver cancer treatment • Bank, bKash & GoFundMe inside." />
+  <meta name="twitter:image" content="https://shmbd.github.io/bazlur-rashid-fund/og-poster.jpg" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Noto+Sans+Bengali:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <style>
+    :root {
+      --bg-page: #eceef1;
+      --bg-card: #ffffff;
+      --border-soft: #d6dbe2;
+      --text-main: #111827;
+      --text-muted: #4b5563;
+      --crimson: #a31621;
+    }
+    body {
+      background-color: var(--bg-page);
+      color: var(--text-main);
+      font-family: 'Inter', 'Noto Sans Bengali', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+    }
+    .poster-surface {
+      background:
+        radial-gradient(circle at 82% 36%, rgba(255, 255, 255, 0.92) 0%, rgba(255, 255, 255, 0.55) 28%, rgba(226, 230, 234, 0) 56%),
+        radial-gradient(circle at 12% 14%, rgba(255, 255, 255, 0.85) 0%, rgba(235, 237, 240, 0) 45%),
+        linear-gradient(155deg, #f3f4f6 0%, #e5e7eb 48%, #c9ced4 100%);
+      color: #111827;
+    }
+    .poster-card {
+      background: rgba(255, 255, 255, 0.96);
+      border: 1px solid rgba(15, 23, 42, 0.08);
+      box-shadow: 0 8px 24px rgba(15, 23, 42, 0.07);
+    }
+    .crimson { color: #a31621; }
+    .bg-crimson { background-color: #a31621; }
+    .border-crimson { border-color: #a31621; }
+    .hover-crimson:hover { background-color: #86101a; }
+
+    .ctrl-input {
+      background: #ffffff;
+      color: #111827;
+      border: 1px solid var(--border-soft);
+      border-radius: 0.5rem;
+      padding: 0.42rem 0.6rem;
+      font-size: 0.8125rem;
+      width: 100%;
+      outline: none;
+    }
+    .ctrl-input:focus { border-color: #a31621; }
+
+    .copy-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.25rem;
+      padding: 0.22rem 0.58rem;
+      border-radius: 9999px;
+      font-size: 0.75rem;
+      font-weight: 600;
+      background: #f3f4f6;
+      color: #1f2937;
+      border: 1px solid #d1d5db;
+      cursor: pointer;
+      transition: all 0.15s ease;
+      white-space: nowrap;
+    }
+    .copy-pill:hover {
+      background: #fee2e2;
+      border-color: #fca5a5;
+      color: #991b1b;
+    }
+    .copy-pill.copied {
+      background: #dcfce7;
+      border-color: #86efac;
+      color: #166534;
+    }
+    .pledge-chip {
+      padding: 0.3rem 0.65rem;
+      border-radius: 9999px;
+      font-size: 0.75rem;
+      font-weight: 600;
+      border: 1px solid #d1d5db;
+      background: #f9fafb;
+      color: #1f2937;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .pledge-chip:hover { border-color: #a31621; color: #a31621; }
+    .pledge-chip.active {
+      background: #a31621;
+      border-color: #a31621;
+      color: #ffffff;
+    }
+    .toolbar-btn {
+      padding: 0.44rem 0.78rem;
+      font-size: 0.75rem;
+      font-weight: 600;
+      border-radius: 0.55rem;
+      border: 1px solid var(--border-soft);
+      background: var(--bg-card);
+      color: var(--text-main);
+      cursor: pointer;
+      transition: all 0.15s ease;
+      white-space: nowrap;
+    }
+    .toolbar-btn:hover { background: #f9fafb; }
+    .toolbar-btn.primary {
+      background: #a31621;
+      border-color: #a31621;
+      color: #ffffff;
+    }
+    .toolbar-btn.primary:hover { background: #86101a; }
+
+    .lang-btn {
+      padding: 0.32rem 0.68rem;
+      font-size: 0.75rem;
+      font-weight: 600;
+      border-radius: 0.4rem;
+      cursor: pointer;
+      color: var(--text-muted);
+    }
+    .lang-btn.active {
+      background: #a31621;
+      color: #ffffff;
+    }
+  </style>
+</head>
+<body class="antialiased m-0 p-0">
+  <div class="max-w-5xl mx-auto px-3 sm:px-5 py-4 sm:py-6 space-y-4">
+
+    <!-- Donor-Focused Action Toolbar -->
+    <div class="bg-white border border-neutral-200 rounded-xl p-2.5 sm:p-3 flex flex-wrap items-center justify-between gap-2 shadow-sm">
+      <div class="flex flex-wrap items-center gap-2">
+        <div class="inline-flex items-center p-0.5 rounded-lg border border-neutral-200 bg-neutral-100">
+          <button type="button" class="lang-btn active" data-lang="en">English</button>
+          <button type="button" class="lang-btn" data-lang="bn">বাংলা</button>
+        </div>
+        <span id="liveStatusPill" class="hidden sm:inline-flex items-center gap-1.5 text-xs font-medium text-neutral-600 px-2.5 py-1 rounded-full bg-neutral-100">
+          <span class="w-2 h-2 rounded-full bg-emerald-600 inline-block"></span>
+          <span id="txtUpdatedPill">Updated: 19 Dec 2026</span>
+        </span>
+      </div>
+      <div class="flex flex-wrap items-center gap-2">
+        <button id="btnShareNative" type="button" class="toolbar-btn">
+          📤 <span id="lblShareBtn">Share</span>
+        </button>
+        <button id="btnCopyShare" type="button" class="toolbar-btn">
+          📋 <span id="lblCopyShareBtn">Copy Text</span>
+        </button>
+        <button id="btnDownloadPng" type="button" class="toolbar-btn primary">
+          ⬇ <span id="lblDownloadBtn">Save Poster (PNG)</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- ========================================================= -->
+    <!-- INTERACTIVE POSTER CANVAS                                 -->
+    <!-- ========================================================= -->
+    <article id="posterRoot" class="poster-surface rounded-2xl overflow-hidden shadow-2xl border border-black/10 relative">
+
+      <div class="relative px-5 sm:px-9 pt-6 sm:pt-9 pb-6 sm:pb-8">
+
+        <!-- Desktop Right-Anchored Portrait -->
+        <div class="hidden md:block absolute top-4 right-0 w-[44%] max-w-[430px] pointer-events-none select-none z-0">
+          <img id="portraitDesktop" src="./assets/portrait.webp" alt="Md. Bazlur Rashid and Imam Mahadi Hasan" class="w-full h-auto block drop-shadow-md" />
+        </div>
+
+        <!-- Mobile Top Portrait -->
+        <div class="md:hidden flex justify-center mb-4">
+          <div class="w-48 sm:w-56 rounded-full overflow-hidden bg-white shadow-md border-4 border-white">
+            <img id="portraitMobile" src="./assets/portrait.webp" alt="Md. Bazlur Rashid and Imam Mahadi Hasan" class="w-full h-auto block" />
+          </div>
+        </div>
+
+        <!-- Hero Typography + Left Stacked Cards -->
+        <div class="relative z-10 md:w-[57%] space-y-4">
+          <!-- Headline Block -->
+          <div class="space-y-1.5">
+            <p id="txtHeadlineTop" class="text-2xl sm:text-4xl font-semibold tracking-tight text-neutral-900 leading-tight">
+              Together we can <span class="crimson font-extrabold">fight</span>
+            </p>
+            <h1 id="txtCancer" class="text-5xl sm:text-7xl font-black tracking-tight text-neutral-950 leading-[0.92]">
+              CANCER
+            </h1>
+            <div class="pt-1">
+              <span id="txtRibbon" class="inline-block bg-crimson text-white text-xs sm:text-base font-bold tracking-[0.14em] px-3.5 py-1.5 uppercase shadow-sm">
+                HEPATOCELLULAR CARCINOMA
+              </span>
+            </div>
+          </div>
+
+          <!-- Patient Intro -->
+          <div class="pt-1 space-y-0.5">
+            <p id="txtHopeLine" class="text-sm sm:text-lg text-neutral-800 font-medium leading-snug">
+              Your small contribution can bring hope &amp; life to
+            </p>
+            <p class="text-lg sm:text-2xl font-extrabold text-neutral-950 tracking-wide">
+              MD. BAZLUR RASHID
+              <span id="txtAgeBadge" class="text-xs sm:text-sm font-semibold text-neutral-600 align-middle ml-1">(Age 72)</span>
+            </p>
+            <p id="txtFamilySpent" class="text-xs sm:text-sm font-semibold text-neutral-700 pt-0.5">
+              Family already spent <span class="crimson font-bold">60+ Lakh BDT</span> • Urgent support needed for remaining sessions
+            </p>
+          </div>
+
+          <!-- LIVE SHARED PROGRESS MODULE -->
+          <div id="liveProgressCard" class="poster-card rounded-2xl p-4 border-l-4 border-crimson space-y-2.5">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <span id="txtMilestoneLabel" class="text-xs sm:text-sm font-bold text-neutral-900">
+                Session 1 Goal (21 Days Left): ৳ 5,00,000
+              </span>
+              <span id="txtPctBadge" class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-bold bg-red-100 crimson">
+                42% Funded
+              </span>
+            </div>
+
+            <div class="flex flex-wrap items-baseline justify-between gap-2">
+              <div>
+                <span id="lblRaised" class="text-xs text-neutral-500 block">Raised So Far</span>
+                <span id="valTotalRaised" class="text-2xl sm:text-3xl font-black text-neutral-950 tabular-nums">৳ 2,07,800</span>
+              </div>
+              <div class="text-right">
+                <span id="lblNeeded" class="text-xs text-neutral-500 block">Still Needed (Session 1)</span>
+                <span id="valSessionLeft" class="text-lg sm:text-xl font-extrabold crimson tabular-nums">৳ 2,92,200</span>
+              </div>
+            </div>
+
+            <div class="w-full h-3 bg-neutral-200 rounded-full overflow-hidden">
+              <div id="barSession" class="h-full bg-crimson rounded-full transition-all duration-500" style="width: 42%"></div>
+            </div>
+
+            <div class="flex flex-wrap items-center justify-between gap-x-3 gap-y-1 text-xs text-neutral-600 font-medium">
+              <span id="txtBreakdownBD">BD (Batch H-23): ৳ 2,00,000</span>
+              <span id="txtBreakdownGfm">GoFundMe (Australia): A$100 (≈ ৳ 7,800)</span>
+            </div>
+
+            <div class="pt-2 border-t border-neutral-200 space-y-1">
+              <div class="flex items-center justify-between text-xs font-semibold text-neutral-700">
+                <span id="txtOverallLabel">Overall 4-Session Goal: ৳ 20,00,000</span>
+                <span id="txtOverallPct" class="tabular-nums">10.4%</span>
+              </div>
+              <div class="grid grid-cols-4 gap-1">
+                <div class="h-1.5 bg-neutral-200 rounded-full overflow-hidden"><div id="seg1" class="h-full bg-neutral-800 rounded-full transition-all duration-500"></div></div>
+                <div class="h-1.5 bg-neutral-200 rounded-full overflow-hidden"><div id="seg2" class="h-full bg-neutral-800 rounded-full transition-all duration-500"></div></div>
+                <div class="h-1.5 bg-neutral-200 rounded-full overflow-hidden"><div id="seg3" class="h-full bg-neutral-800 rounded-full transition-all duration-500"></div></div>
+                <div class="h-1.5 bg-neutral-200 rounded-full overflow-hidden"><div id="seg4" class="h-full bg-neutral-800 rounded-full transition-all duration-500"></div></div>
+              </div>
+            </div>
+          </div>
+
+          <p id="txtContributeIntro" class="text-sm sm:text-base font-bold text-neutral-900 pt-1">
+            You can contribute through the following
+          </p>
+
+          <!-- CARD 1: BANK TRANSFER (BANGLADESH) -->
+          <div class="poster-card rounded-2xl p-4 sm:p-5 space-y-2.5">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <h2 class="text-base sm:text-lg font-extrabold text-neutral-950">
+                <span id="txtBankTitle">Bank Transfer</span>
+                <span id="txtBankSub" class="text-xs sm:text-sm font-medium text-neutral-600 ml-1">(Bangladesh)</span>
+              </h2>
+              <button type="button" class="copy-pill" data-copy-all-bank>
+                📋 <span id="txtCopyBankAll">Copy All</span>
+              </button>
+            </div>
+
+            <div class="grid grid-cols-1 gap-1.5 text-xs sm:text-sm">
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <div>
+                  <span class="text-neutral-600 font-medium inline-block w-32 sm:w-36" id="lblAcNo">Account Number:</span>
+                  <span class="font-extrabold crimson tracking-wide tabular-nums">3011440057416</span>
+                </div>
+                <button type="button" class="copy-pill" data-copy="3011440057416">Copy A/C</button>
+              </div>
+              <div>
+                <span class="text-neutral-600 font-medium inline-block w-32 sm:w-36" id="lblAcHolder">Account Holder:</span>
+                <span class="font-bold crimson">Imam Mahadi Hasan</span>
+              </div>
+              <div>
+                <span class="text-neutral-600 font-medium inline-block w-32 sm:w-36" id="lblBank">Bank:</span>
+                <span class="font-semibold text-neutral-900">Eastern Bank PLC</span>
+              </div>
+              <div>
+                <span class="text-neutral-600 font-medium inline-block w-32 sm:w-36" id="lblBranch">Branch:</span>
+                <span class="font-semibold text-neutral-900">Rajshahi</span>
+              </div>
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <div>
+                  <span class="text-neutral-600 font-medium inline-block w-32 sm:w-36" id="lblRouting">Routing Number:</span>
+                  <span class="font-bold text-neutral-950 tabular-nums">095811938</span>
+                </div>
+                <button type="button" class="copy-pill" data-copy="095811938">Copy Routing</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- CARD 2: BKASH (PERSONAL - BANGLADESH) -->
+          <div class="poster-card rounded-2xl p-4 sm:p-5 space-y-2">
+            <h2 class="text-base sm:text-lg font-extrabold text-neutral-950">
+              bKash
+              <span id="txtBkashSub" class="text-xs sm:text-sm font-medium text-neutral-600 ml-1">(Personal Acc. Number - Bangladesh)</span>
+            </h2>
+
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <div class="flex flex-wrap items-baseline gap-2">
+                <span id="lblBkashNo" class="text-xs sm:text-sm font-medium text-neutral-600">bKash Number:</span>
+                <span class="text-xl sm:text-2xl font-black crimson tracking-wider tabular-nums">01515608340</span>
+              </div>
+              <button type="button" class="copy-pill" data-copy="01515608340">
+                📋 <span id="txtCopyBkash">Copy bKash</span>
+              </button>
+            </div>
+
+            <p id="txtBkashHint" class="text-xs text-neutral-600">
+              Send via the bKash app or dial <strong class="crimson">*247#</strong> using the <strong class="text-neutral-900">Send Money</strong> option
+            </p>
+          </div>
+        </div>
+
+        <!-- BOTTOM TWO EQUAL CARDS: GOFUNDME + CONTACT -->
+        <div class="relative z-10 grid grid-cols-1 md:grid-cols-2 gap-4 mt-4">
+
+          <!-- CARD 3: GOFUNDME -->
+          <div class="poster-card rounded-2xl p-4 sm:p-5 flex items-center justify-between gap-4">
+            <div class="space-y-2.5 min-w-0 flex-1">
+              <div>
+                <h2 class="text-base sm:text-lg font-extrabold text-neutral-950 leading-tight">
+                  GoFundMe
+                  <span id="txtGfmSub" class="text-xs sm:text-sm font-medium text-neutral-600 block sm:inline sm:ml-1">(International Donations)</span>
+                </h2>
+                <p id="txtGfmDesc" class="text-xs text-neutral-600 mt-1">
+                  Donate securely from anywhere (Australia-operated by Batch H-23). Scan QR code or click below:
+                </p>
+              </div>
+
+              <div class="flex flex-wrap items-center gap-2">
+                <a href="https://www.gofundme.com/f/together-we-can-make-a-difference-3xksy"
+                   target="_blank" rel="noopener noreferrer"
+                   class="inline-flex items-center gap-1.5 bg-neutral-950 hover:bg-neutral-800 text-white text-xs font-bold px-3.5 py-2 rounded-full transition-colors">
+                  <span id="txtGfmCta">Donate on GoFundMe ↗</span>
+                </a>
+                <button type="button" class="copy-pill" data-copy="https://www.gofundme.com/f/together-we-can-make-a-difference-3xksy">
+                  🔗 <span id="txtCopyLink">Copy Link</span>
+                </button>
+              </div>
+
+              <p class="text-xs text-neutral-500 font-mono truncate">
+                gofundme.com/f/together-we-can-make-a-difference-3xksy
+              </p>
+              <p id="txtGfmMedNote" class="text-xs text-neutral-600">
+                ***Medical documentation &amp; treatment details available on GoFundMe
+              </p>
+            </div>
+
+            <button id="btnZoomQr" type="button" title="Click to enlarge QR code"
+                    class="shrink-0 rounded-xl overflow-hidden shadow-md hover:scale-105 transition-transform cursor-pointer border-0 p-0 bg-transparent">
+              <img id="qrPosterImg" src="./assets/qr.webp" alt="Scan GoFundMe QR Code" class="w-24 sm:w-28 h-auto block" />
+              <span class="sr-only">Zoom QR Code</span>
+            </button>
+          </div>
+
+          <!-- CARD 4: CONTACT PERSON & CONFIRMATION -->
+          <div class="poster-card rounded-2xl p-4 sm:p-5 flex flex-col justify-between gap-3">
+            <div class="space-y-1.5">
+              <h2 id="txtContactTitle" class="text-sm sm:text-base font-extrabold text-neutral-950">
+                Contact Person &amp; Transaction Confirmation
+              </h2>
+              <p class="text-sm sm:text-base font-extrabold crimson">Md. Saddam Hossain (H-23)</p>
+              <div class="flex flex-wrap items-center gap-2 text-xs sm:text-sm">
+                <span class="font-bold crimson tabular-nums">WhatsApp: +8801521111532</span>
+                <button type="button" class="copy-pill" data-copy="+8801521111532">Copy</button>
+              </div>
+              <div class="flex flex-wrap items-center gap-2 text-xs sm:text-sm">
+                <a href="mailto:sh20nov@gmail.com" class="font-bold crimson hover:underline">sh20nov@gmail.com</a>
+                <button type="button" class="copy-pill" data-copy="sh20nov@gmail.com">Copy</button>
+              </div>
+            </div>
+
+            <div class="pt-2 border-t border-neutral-200 space-y-2">
+              <p id="txtImpactPrompt" class="text-xs font-semibold text-neutral-700">
+                Quick-confirm your donation via WhatsApp (tap amount):
+              </p>
+              <div class="flex flex-wrap gap-1.5" id="pledgeChips">
+                <button type="button" class="pledge-chip" data-amt="1000" data-cur="BDT">৳ 1,000</button>
+                <button type="button" class="pledge-chip" data-amt="5000" data-cur="BDT">৳ 5,000</button>
+                <button type="button" class="pledge-chip active" data-amt="10000" data-cur="BDT">৳ 10,000</button>
+                <button type="button" class="pledge-chip" data-amt="25000" data-cur="BDT">৳ 25,000</button>
+                <button type="button" class="pledge-chip" data-amt="100" data-cur="AUD">A$100</button>
+              </div>
+              <div class="flex flex-wrap items-center justify-between gap-2 pt-0.5">
+                <span id="txtImpactNote" class="text-xs text-neutral-600 font-medium">Covers 3.4% of Session 1 remaining gap</span>
+                <a id="waConfirmLink" href="#" target="_blank" rel="noopener noreferrer"
+                   class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-bold bg-emerald-700 hover:bg-emerald-800 text-white transition-colors">
+                  <span id="txtWaBtn">Confirm on WhatsApp ↗</span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- SOLID BLACK FOOTER BAR -->
+      <footer class="bg-neutral-950 text-white px-4 sm:px-8 py-4 sm:py-5 text-center space-y-1">
+        <p id="txtFooterTop" class="text-xs sm:text-base font-bold text-white/95">
+          Contribution for MD. BAZLUR RASHID (Age-72), father of IMAM MAHADI HASAN (Batch H-23)
+        </p>
+        <p id="txtFooterGoal" class="text-base sm:text-2xl font-black text-red-500 tracking-wide">
+          Funding Target: BDT 20,00,000 (20 Lakh) • Approx. USD 16,050
+        </p>
+      </footer>
+    </article>
+
+    <!-- Subtle Admin Controls Footer (for Batch H-23 coordinators) -->
+    <div class="text-center space-y-3 pt-1">
+      <button id="btnToggleAdmin" type="button" class="text-xs font-medium text-neutral-500 hover:text-neutral-800 underline cursor-pointer bg-transparent border-0">
+        Organizer Tools: Preview Progress / Export Custom PNG
+      </button>
+
+      <div id="adminDrawer" class="hidden text-left bg-white border border-neutral-200 rounded-xl p-4 space-y-3 shadow-sm">
+        <div class="flex flex-wrap items-center justify-between gap-2 pb-2 border-b border-neutral-200">
+          <div>
+            <h2 class="text-sm font-bold text-neutral-900">Organizer Preview &amp; Live Update</h2>
+            <p class="text-xs text-neutral-600">Preview updated figures below to export a fresh PNG, or update <code class="font-mono bg-neutral-100 px-1 rounded">progress.json</code> on GitHub so all visitors see the new numbers live.</p>
+          </div>
+          <a href="https://github.com/shmbd/bazlur-rashid-fund/edit/main/progress.json"
+             target="_blank" rel="noopener noreferrer"
+             class="toolbar-btn primary">
+            Update Live progress.json on GitHub ↗
+          </a>
+        </div>
+
+        <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-6 gap-2.5">
+          <div>
+            <label class="block text-xs text-neutral-600 mb-1" for="inLocal">Local BD (৳)</label>
+            <input id="inLocal" type="number" min="0" step="1000" value="200000" class="ctrl-input" />
+          </div>
+          <div>
+            <label class="block text-xs text-neutral-600 mb-1" for="inGfm">GoFundMe ($)</label>
+            <input id="inGfm" type="number" min="0" step="10" value="100" class="ctrl-input" />
+          </div>
+          <div>
+            <label class="block text-xs text-neutral-600 mb-1" for="inCurr">Currency</label>
+            <select id="inCurr" class="ctrl-input">
+              <option value="AUD" selected>AUD (A$)</option>
+              <option value="USD">USD ($)</option>
+            </select>
+          </div>
+          <div>
+            <label class="block text-xs text-neutral-600 mb-1" for="inFx">Rate (৳ / 1$)</label>
+            <input id="inFx" type="number" min="1" step="1" value="78" class="ctrl-input" />
+          </div>
+          <div>
+            <label class="block text-xs text-neutral-600 mb-1" for="inSession">Session #</label>
+            <select id="inSession" class="ctrl-input">
+              <option value="1" selected>Session 1 (5L)</option>
+              <option value="2">Session 2 (10L)</option>
+              <option value="3">Session 3 (15L)</option>
+              <option value="4">Session 4 (20L)</option>
+            </select>
+          </div>
+          <div>
+            <label class="block text-xs text-neutral-600 mb-1" for="inDays">Days Left</label>
+            <input id="inDays" type="number" min="0" step="1" value="21" class="ctrl-input" />
+          </div>
+        </div>
+
+        <div class="flex flex-wrap items-center justify-between gap-2 pt-1">
+          <label class="inline-flex items-center gap-2 text-xs font-medium text-neutral-700 cursor-pointer select-none">
+            <input id="showProgressToggle" type="checkbox" checked class="w-4 h-4 accent-[#a31621]" />
+            <span>Show live progress bar on poster &amp; PNG</span>
+          </label>
+          <button id="btnCopyJson" type="button" class="copy-pill">📋 Copy progress.json</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Toast -->
+    <div id="toast" class="fixed bottom-5 right-5 z-50 px-4 py-2.5 rounded-xl bg-neutral-950 text-white text-xs font-semibold shadow-xl border border-white/15 opacity-0 pointer-events-none transition-opacity duration-200">
+      Copied!
+    </div>
+
+    <!-- QR Zoom Modal -->
+    <div id="qrModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/75 p-4">
+      <div class="bg-white text-neutral-950 rounded-2xl max-w-sm w-full p-5 text-center space-y-3 shadow-2xl">
+        <div class="flex items-center justify-between">
+          <h3 class="text-sm font-extrabold">Scan to Donate on GoFundMe</h3>
+          <button id="btnCloseQrModal" type="button" class="text-xs font-bold px-2.5 py-1 rounded-lg bg-neutral-100 hover:bg-neutral-200 cursor-pointer">✕ Close</button>
+        </div>
+        <div class="flex justify-center py-2">
+          <img src="./assets/qr.webp" alt="Enlarged GoFundMe QR Code" class="w-56 h-auto rounded-2xl shadow-lg" />
+        </div>
+        <p class="text-xs text-neutral-600">Point your phone camera at this QR code to open the verified GoFundMe campaign for <strong>Md. Bazlur Rashid</strong>.</p>
+        <a href="https://www.gofundme.com/f/together-we-can-make-a-difference-3xksy"
+           target="_blank" rel="noopener noreferrer"
+           class="inline-block w-full py-2.5 rounded-xl bg-crimson hover-crimson text-white text-xs font-bold">
+          Open GoFundMe Directly ↗
+        </a>
+      </div>
+    </div>
+
+    <!-- Offscreen HD Canvas for 1280x1280 Poster PNG Export -->
+    <canvas id="exportCanvas" width="1280" height="1280" class="hidden"></canvas>
+  </div>
+
+  <script>
+    (function () {
+      const LIVE_URL = 'https://shmbd.github.io/bazlur-rashid-fund/';
+      const GFM_URL = 'https://www.gofundme.com/f/together-we-can-make-a-difference-3xksy';
+      const GFM_SHORT = 'gofundme.com/f/together-we-can-make-a-difference-3xksy';
+
+      const state = {
+        lang: 'en',
+        showProgress: true,
+        localRaised: 200000,
+        gfmRaised: 100,
+        gfmCurr: 'AUD',
+        fxRate: 78,
+        session: 1,
+        daysLeft: 21,
+        updatedAt: '19 Dec 2026',
+        selectedPledgeAmt: 10000,
+        selectedPledgeCur: 'BDT'
+      };
+
+      const el = (id) => document.getElementById(id);
+
+      const portraitImgObj = new Image();
+      portraitImgObj.src = './assets/portrait.webp';
+      const qrImgObj = new Image();
+      qrImgObj.src = './assets/qr.webp';
+
+      const BN_DIGITS = ['০', '১', '২', '৩', '৪', '৫', '৬', '৭', '৮', '৯'];
+      function toBn(str) {
+        return String(str).replace(/\d/g, (d) => BN_DIGITS[Number(d)]);
+      }
+
+      function formatIndian(num) {
+        const n = Math.max(0, Math.round(Number(num) || 0));
+        const s = String(n);
+        if (s.length <= 3) return s;
+        return s.slice(0, -3).replace(/\B(?=(\d{2})+(?!\d))/g, ',') + ',' + s.slice(-3);
+      }
+
+      function fmtBDT(num, isBn) {
+        const f = formatIndian(num);
+        return '৳ ' + (isBn ? toBn(f) : f);
+      }
+
+      function computeMetrics() {
+        const sessionGoal = 500000;
+        const totalGoal = 2000000;
+        const gfmBDT = Math.round(state.gfmRaised * state.fxRate);
+        const totalRaised = state.localRaised + gfmBDT;
+        const cumulativeTarget = Math.min(totalGoal, state.session * sessionGoal);
+        const prevTarget = (state.session - 1) * sessionGoal;
+        const inSession = Math.max(0, totalRaised - prevTarget);
+        const sessionLeft = Math.max(0, cumulativeTarget - totalRaised);
+        const sessionPct = Math.min(100, Math.round((inSession / sessionGoal) * 100));
+        const totalLeft = Math.max(0, totalGoal - totalRaised);
+        const totalPct = Math.min(100, Math.round((totalRaised / totalGoal) * 1000) / 10);
+        return {
+          sessionGoal, totalGoal, gfmBDT, totalRaised,
+          cumulativeTarget, inSession, sessionLeft, sessionPct, totalLeft, totalPct
+        };
+      }
+
+      function syncInputsFromState() {
+        el('inLocal').value = state.localRaised;
+        el('inGfm').value = state.gfmRaised;
+        el('inCurr').value = state.gfmCurr;
+        el('inFx').value = state.fxRate;
+        el('inSession').value = String(state.session);
+        el('inDays').value = state.daysLeft;
+        el('showProgressToggle').checked = state.showProgress;
+        document.querySelectorAll('[data-lang]').forEach((b) => {
+          b.classList.toggle('active', b.dataset.lang === state.lang);
+        });
+      }
+
+      function renderUI() {
+        const m = computeMetrics();
+        const isBn = state.lang === 'bn';
+        const currSym = state.gfmCurr === 'AUD' ? 'A$' : '$';
+
+        el('liveProgressCard').classList.toggle('hidden', !state.showProgress);
+        el('txtUpdatedPill').textContent = isBn ? `আপডেট: ${state.updatedAt}` : `Updated: ${state.updatedAt}`;
+        el('lblShareBtn').textContent = isBn ? 'শেয়ার লিংক' : 'Share';
+        el('lblCopyShareBtn').textContent = isBn ? 'টেক্সট কপি' : 'Copy Text';
+        el('lblDownloadBtn').textContent = isBn ? 'পোস্টার সেভ (PNG)' : 'Save Poster (PNG)';
+
+        el('txtHeadlineTop').innerHTML = isBn
+          ? 'সবাই মিলে <span class="crimson font-extrabold">ক্যান্সারের</span> বিরুদ্ধে লড়ি'
+          : 'Together we can <span class="crimson font-extrabold">fight</span>';
+        el('txtRibbon').textContent = isBn
+          ? 'HEPATOCELLULAR CARCINOMA • লিভার ক্যান্সার'
+          : 'HEPATOCELLULAR CARCINOMA';
+        el('txtHopeLine').textContent = isBn
+          ? 'আপনার সামান্য সহযোগিতাই নতুন আশার আলো হতে পারে'
+          : 'Your small contribution can bring hope & life to';
+        el('txtAgeBadge').textContent = isBn ? '(বয়স ৭২)' : '(Age 72)';
+        el('txtFamilySpent').innerHTML = isBn
+          ? 'পরিবার ইতোমধ্যে <span class="crimson font-bold">৬০+ লক্ষ টাকা</span> খরচ করেছে • বাকি সেশনগুলোর জন্য পাশে দাঁড়ান'
+          : 'Family already spent <span class="crimson font-bold">60+ Lakh BDT</span> • Urgent support needed for remaining sessions';
+
+        el('txtMilestoneLabel').textContent = isBn
+          ? `সেশন ${toBn(state.session)} লক্ষ্য (বাকি ${toBn(state.daysLeft)} দিন): ${fmtBDT(m.sessionGoal, true)}`
+          : `Session ${state.session} Goal (${state.daysLeft} Days Left): ${fmtBDT(m.sessionGoal, false)}`;
+        el('txtPctBadge').textContent = m.sessionLeft === 0
+          ? (isBn ? 'সেশন সম্পন্ন ✓' : 'Funded ✓')
+          : (isBn ? `${toBn(m.sessionPct)}% সম্পন্ন` : `${m.sessionPct}% Funded`);
+        el('lblRaised').textContent = isBn ? 'মোট সংগৃহীত' : 'Raised So Far';
+        el('valTotalRaised').textContent = fmtBDT(m.totalRaised, isBn);
+        el('lblNeeded').textContent = m.sessionLeft === 0
+          ? (isBn ? 'পরবর্তী সেশনে অগ্রসর' : 'Session Goal Met')
+          : (isBn ? `সেশন ${toBn(state.session)}-এ আরও বাকি` : `Still Needed (Session ${state.session})`);
+        el('valSessionLeft').textContent = m.sessionLeft === 0
+          ? (isBn ? 'সম্পন্ন ✓' : 'Complete ✓')
+          : fmtBDT(m.sessionLeft, isBn);
+        el('barSession').style.width = `${Math.max(m.sessionPct > 0 ? 4 : 0, m.sessionPct)}%`;
+
+        el('txtBreakdownBD').textContent = isBn
+          ? `বাংলাদেশ (ব্যাচ H-23): ${fmtBDT(state.localRaised, true)}`
+          : `BD (Batch H-23): ${fmtBDT(state.localRaised, false)}`;
+        el('txtBreakdownGfm').textContent = isBn
+          ? `GoFundMe (অস্ট্রেলিয়া): ${currSym}${toBn(state.gfmRaised)} (≈ ${fmtBDT(m.gfmBDT, true)})`
+          : `GoFundMe (Australia): ${currSym}${state.gfmRaised} (≈ ${fmtBDT(m.gfmBDT, false)})`;
+
+        el('txtOverallLabel').textContent = isBn
+          ? `মোট ৪ সেশনের লক্ষ্য: ৳ ২০,০০,০০০ (বাকি ${fmtBDT(m.totalLeft, true)})`
+          : `Overall 4-Session Goal: ৳ 20,00,000 (Left: ${fmtBDT(m.totalLeft, false)})`;
+        el('txtOverallPct').textContent = isBn ? `${toBn(m.totalPct)}%` : `${m.totalPct}%`;
+
+        for (let s = 1; s <= 4; s++) {
+          const segStart = (s - 1) * 500000;
+          const fill = Math.max(0, Math.min(100, ((m.totalRaised - segStart) / 500000) * 100));
+          el('seg' + s).style.width = `${fill}%`;
+        }
+
+        el('txtContributeIntro').textContent = isBn
+          ? 'নিচের যেকোনো মাধ্যমে সহযোগিতা পাঠাতে পারেন'
+          : 'You can contribute through the following';
+        el('txtBankTitle').textContent = isBn ? 'ব্যাংক ট্রান্সফার' : 'Bank Transfer';
+        el('txtBankSub').textContent = isBn ? '(বাংলাদেশ)' : '(Bangladesh)';
+        el('txtCopyBankAll').textContent = isBn ? 'সব কপি' : 'Copy All';
+        el('lblAcNo').textContent = isBn ? 'অ্যাকাউন্ট নম্বর:' : 'Account Number:';
+        el('lblAcHolder').textContent = isBn ? 'অ্যাকাউন্ট হোল্ডার:' : 'Account Holder:';
+        el('lblBank').textContent = isBn ? 'ব্যাংক:' : 'Bank:';
+        el('lblBranch').textContent = isBn ? 'শাখা:' : 'Branch:';
+        el('lblRouting').textContent = isBn ? 'রাউটিং নম্বর:' : 'Routing Number:';
+
+        el('txtBkashSub').textContent = isBn ? '(পার্সোনাল নম্বর - বাংলাদেশ)' : '(Personal Acc. Number - Bangladesh)';
+        el('lblBkashNo').textContent = isBn ? 'বিকাশ নম্বর:' : 'bKash Number:';
+        el('txtCopyBkash').textContent = isBn ? 'কপি করুন' : 'Copy bKash';
+        el('txtBkashHint').innerHTML = isBn
+          ? 'বিকাশ অ্যাপ অথবা <strong class="crimson">*247#</strong> ডায়াল করে <strong class="text-neutral-900">Send Money</strong> অপশনে পাঠান'
+          : 'Send via the bKash app or dial <strong class="crimson">*247#</strong> using the <strong class="text-neutral-900">Send Money</strong> option';
+
+        el('txtGfmSub').textContent = isBn ? '(বিদেশ থেকে অনুদান)' : '(International Donations)';
+        el('txtGfmDesc').textContent = isBn
+          ? 'বিশ্বের যেকোনো প্রান্ত থেকে নিরাপদে অনুদান দিন (অস্ট্রেলিয়া থেকে ব্যাচ H-23 পরিচালিত)। QR স্ক্যান করুন বা লিংকে ক্লিক করুন:'
+          : 'Donate securely from anywhere (Australia-operated by Batch H-23). Scan QR code or click below:';
+        el('txtGfmCta').textContent = isBn ? 'GoFundMe-তে ডোনেট করুন ↗' : 'Donate on GoFundMe ↗';
+        el('txtCopyLink').textContent = isBn ? 'লিংক কপি' : 'Copy Link';
+        el('txtGfmMedNote').textContent = isBn
+          ? '***মেডিকেল রিপোর্ট ও চিকিৎসার বিস্তারিত GoFundMe পেজে দেওয়া আছে'
+          : '***Medical documentation & treatment details available on GoFundMe';
+
+        el('txtContactTitle').textContent = isBn
+          ? 'যোগাযোগ ও লেনদেন নিশ্চিতকরণ'
+          : 'Contact Person & Transaction Confirmation';
+        el('txtImpactPrompt').textContent = isBn
+          ? 'WhatsApp-এ লেনদেন জানাতে অ্যামাউন্ট সিলেক্ট করুন:'
+          : 'Quick-confirm your donation via WhatsApp (tap amount):';
+        el('txtWaBtn').textContent = isBn ? 'WhatsApp-এ জানান ↗' : 'Confirm on WhatsApp ↗';
+
+        el('txtFooterTop').textContent = isBn
+          ? 'মোঃ বজলুর রশিদ (বয়স-৭২), পিতা — ইমাম মাহাদী হাসান (ব্যাচ H-23)-এর চিকিৎসার জন্য সহযোগিতা'
+          : 'Contribution for MD. BAZLUR RASHID (Age-72), father of IMAM MAHADI HASAN (Batch H-23)';
+        el('txtFooterGoal').textContent = isBn
+          ? 'মোট লক্ষ্য: ২০,০০,০০০ টাকা (২০ লক্ষ) • আনুমানিক USD 16,050'
+          : 'Funding Target: BDT 20,00,000 (20 Lakh) • Approx. USD 16,050';
+
+        const amtBdt = state.selectedPledgeCur === 'AUD'
+          ? Math.round(state.selectedPledgeAmt * state.fxRate)
+          : state.selectedPledgeAmt;
+        const denom = Math.max(1, m.sessionLeft || m.sessionGoal);
+        const sharePct = Math.min(100, Math.round((amtBdt / denom) * 1000) / 10);
+        const labelAmt = state.selectedPledgeCur === 'AUD'
+          ? `A$${state.selectedPledgeAmt}`
+          : `BDT ${formatIndian(state.selectedPledgeAmt)}`;
+
+        el('txtImpactNote').textContent = m.sessionLeft > 0
+          ? (isBn
+              ? `সেশন ${toBn(state.session)}-এর বাকি অংশের ${toBn(sharePct)}% পূরণ করবে`
+              : `Covers ${sharePct}% of Session ${state.session} remaining gap`)
+          : (isBn ? 'পরবর্তী সেশনে সরাসরি সহায়তা করবে' : 'Directly supports the next treatment cycle');
+
+        const waMsg = isBn
+          ? `আসসালামু আলাইকুম সাদ্দাম ভাই, মোঃ বজলুর রশিদ আঙ্কেলের চিকিৎসার জন্য ${labelAmt} পাঠিয়েছি। (মাধ্যম: ব্যাংক/বিকাশ/GoFundMe | TrxID: )`
+          : `Assalamu Alaikum Saddam vai, I have contributed ${labelAmt} for Md. Bazlur Rashid uncle's treatment. (Channel: Bank/bKash/GoFundMe | TrxID: )`;
+        el('waConfirmLink').href = `https://wa.me/8801521111532?text=${encodeURIComponent(waMsg)}`;
+      }
+
+      let toastTimer = null;
+      function showToast(msg) {
+        const t = el('toast');
+        t.textContent = msg;
+        t.style.opacity = '1';
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => { t.style.opacity = '0'; }, 2200);
+      }
+
+      function copyText(text, btn) {
+        const onOk = () => {
+          showToast(state.lang === 'bn' ? 'কপি হয়েছে ✓' : 'Copied to clipboard ✓');
+          if (btn) {
+            const orig = btn.innerHTML;
+            btn.classList.add('copied');
+            btn.textContent = '✓ Copied';
+            setTimeout(() => {
+              btn.classList.remove('copied');
+              btn.innerHTML = orig;
+            }, 1500);
+          }
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(text).then(onOk).catch(() => fallbackCopy(text, onOk));
+        } else {
+          fallbackCopy(text, onOk);
+        }
+      }
+
+      function fallbackCopy(text, cb) {
+        const ta = document.createElement('textarea');
+        ta.value = text;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        try { document.execCommand('copy'); cb(); } catch (e) {}
+        document.body.removeChild(ta);
+      }
+
+      function buildShareMessage() {
+        const m = computeMetrics();
+        const isBn = state.lang === 'bn';
+        const currSym = state.gfmCurr === 'AUD' ? 'A$' : '$';
+        if (isBn) {
+          return `🔴 *ক্যান্সারের বিরুদ্ধে লড়াইয়ে পাশে দাঁড়ান — মোঃ বজলুর রশিদ (বয়স-৭২)*
+ইমাম মাহাদী হাসান (ব্যাচ H-23)-এর বাবা লিভার ক্যান্সারে (Hepatocellular Carcinoma) আক্রান্ত। পরিবার ইতোমধ্যে *৬০+ লক্ষ টাকা* খরচ করেছে। বাকি ৪ সেশনের জন্য আরও *২০ লক্ষ টাকা* প্রয়োজন।
+
+🎯 *সেশন ${toBn(state.session)} লক্ষ্য (বাকি ${toBn(state.daysLeft)} দিন): ৳ ৫,০০,০০০*
+✅ সংগৃহীত: *${fmtBDT(m.totalRaised, true)}* (${toBn(m.sessionPct)}%) — দেশ: ${fmtBDT(state.localRaised, true)} | GoFundMe: ${currSym}${toBn(state.gfmRaised)}
+⏳ এই সেশনে বাকি: *${fmtBDT(m.sessionLeft, true)}*
+
+🔗 *লাইভ পোস্টার ও ১-ক্লিক কপি:*
+${LIVE_URL}
+
+🏦 *Bank Transfer (Bangladesh):*
+• A/C: 3011440057416 | Imam Mahadi Hasan
+• Eastern Bank PLC, Rajshahi | Routing: 095811938
+
+📱 *bKash (Personal):* 01515608340 (Send Money)
+
+🌍 *GoFundMe (বিদেশ থেকে):*
+${GFM_URL}
+
+📞 *যোগাযোগ ও কনফার্মেশন:* Md. Saddam Hossain (H-23)
+WhatsApp: +8801521111532 | sh20nov@gmail.com`;
+        }
+        return `🔴 *Together We Can Fight Cancer — MD. BAZLUR RASHID (Age-72)*
+Father of Imam Mahadi Hasan (Batch H-23) is fighting Liver Cancer (Hepatocellular Carcinoma). The family has already spent *60+ Lakh BDT*, and urgently needs *BDT 20,00,000 (Approx. USD 16,050)* for the remaining sessions.
+
+🎯 *Session ${state.session} Goal (${state.daysLeft} days left): ৳ 5,00,000*
+✅ Raised So Far: *${fmtBDT(m.totalRaised, false)}* (${m.sessionPct}%) — BD: ${fmtBDT(state.localRaised, false)} | GoFundMe: ${currSym}${state.gfmRaised}
+⏳ Still Needed for Session ${state.session}: *${fmtBDT(m.sessionLeft, false)}*
+
+🔗 *Live Interactive Poster (1-Click Copy & Progress):*
+${LIVE_URL}
+
+🏦 *Bank Transfer (Bangladesh):*
+• Account Number: 3011440057416
+• Account Holder: Imam Mahadi Hasan
+• Bank: Eastern Bank PLC, Rajshahi | Routing: 095811938
+
+📱 *bKash (Personal - Bangladesh):* 01515608340 (Send Money)
+
+🌍 *GoFundMe (International Donations):*
+${GFM_URL}
+
+📞 *Contact & Transaction Confirmation:* Md. Saddam Hossain (H-23)
+WhatsApp: +8801521111532 | Email: sh20nov@gmail.com`;
+      }
+
+      // 1280x1280 HD PNG Exporter
+      const FONT = "'Inter', 'Noto Sans Bengali', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif";
+
+      function rrPath(ctx, x, y, w, h, r) {
+        const rad = Math.min(r, w / 2, h / 2);
+        ctx.beginPath();
+        ctx.moveTo(x + rad, y);
+        ctx.arcTo(x + w, y, x + w, y + h, rad);
+        ctx.arcTo(x + w, y + h, x, y + h, rad);
+        ctx.arcTo(x, y + h, x, y, rad);
+        ctx.arcTo(x, y, x + w, y, rad);
+        ctx.closePath();
+      }
+
+      function drawCardBox(ctx, x, y, w, h, r = 24) {
+        ctx.save();
+        ctx.shadowColor = 'rgba(15, 23, 42, 0.08)';
+        ctx.shadowBlur = 22;
+        ctx.shadowOffsetY = 8;
+        rrPath(ctx, x, y, w, h, r);
+        ctx.fillStyle = '#FFFFFF';
+        ctx.fill();
+        ctx.restore();
+        rrPath(ctx, x, y, w, h, r);
+        ctx.strokeStyle = 'rgba(15, 23, 42, 0.07)';
+        ctx.lineWidth = 2;
+        ctx.stroke();
+      }
+
+      function wrapCanvasText(ctx, text, x, y, maxW, lineH, maxLines) {
+        const words = text.split(/\s+/);
+        const lines = [];
+        let cur = '';
+        for (const w of words) {
+          const test = cur ? cur + ' ' + w : w;
+          if (ctx.measureText(test).width <= maxW) {
+            cur = test;
+          } else {
+            if (cur) lines.push(cur);
+            cur = w;
+          }
+        }
+        if (cur) lines.push(cur);
+        const out = maxLines ? lines.slice(0, maxLines) : lines;
+        out.forEach((ln, i) => ctx.fillText(ln, x, y + i * lineH));
+        return y + out.length * lineH;
+      }
+
+      function exportPosterPng() {
+        const m = computeMetrics();
+        const isBn = state.lang === 'bn';
+        const currSym = state.gfmCurr === 'AUD' ? 'A$' : '$';
+        const canvas = el('exportCanvas');
+        const W = 1280, H = 1280;
+        canvas.width = W;
+        canvas.height = H;
+        const ctx = canvas.getContext('2d');
+
+        const bg = ctx.createLinearGradient(0, 0, W, H);
+        bg.addColorStop(0, '#F3F4F6');
+        bg.addColorStop(0.55, '#E4E7EB');
+        bg.addColorStop(1, '#C4C9D0');
+        ctx.fillStyle = bg;
+        ctx.fillRect(0, 0, W, H);
+
+        const glow = ctx.createRadialGradient(220, 180, 20, 220, 180, 480);
+        glow.addColorStop(0, 'rgba(255,255,255,0.85)');
+        glow.addColorStop(1, 'rgba(255,255,255,0)');
+        ctx.fillStyle = glow;
+        ctx.fillRect(0, 0, W, H);
+
+        if (portraitImgObj.complete && portraitImgObj.naturalWidth > 0) {
+          ctx.drawImage(portraitImgObj, 668, 96, 612, 740);
+        }
+
+        const lx = 64;
+        if (!isBn) {
+          ctx.font = `600 46px ${FONT}`;
+          ctx.fillStyle = '#111827';
+          const part1 = 'Together we can ';
+          ctx.fillText(part1, lx, 102);
+          const p1w = ctx.measureText(part1).width;
+          ctx.font = `800 46px ${FONT}`;
+          ctx.fillStyle = '#A31621';
+          ctx.fillText('fight', lx + p1w, 102);
+        } else {
+          ctx.font = `700 38px ${FONT}`;
+          ctx.fillStyle = '#111827';
+          ctx.fillText('সবাই মিলে লড়ি ক্যান্সারের বিরুদ্ধে', lx, 102);
+        }
+
+        ctx.font = `900 106px ${FONT}`;
+        ctx.fillStyle = '#0D0D0D';
+        ctx.fillText('CANCER', lx - 2, 198);
+
+        ctx.fillStyle = '#A31621';
+        ctx.fillRect(lx, 212, 558, 48);
+        ctx.fillStyle = '#FFFFFF';
+        ctx.font = `700 24px ${FONT}`;
+        ctx.textBaseline = 'middle';
+        ctx.fillText(isBn ? 'HEPATOCELLULAR CARCINOMA • লিভার ক্যান্সার' : 'HEPATOCELLULAR CARCINOMA', lx + 18, 237);
+        ctx.textBaseline = 'alphabetic';
+
+        ctx.fillStyle = '#1F2937';
+        ctx.font = `500 24px ${FONT}`;
+        ctx.fillText(isBn ? 'আপনার সামান্য সহযোগিতাই নতুন আশার আলো হতে পারে' : 'Your small contribution can bring hope & life to', lx, 298);
+        ctx.fillStyle = '#0D0D0D';
+        ctx.font = `800 28px ${FONT}`;
+        ctx.fillText('MD. BAZLUR RASHID', lx, 334);
+
+        const colW = 576;
+        let curY = 352;
+
+        if (state.showProgress) {
+          const pH = 122;
+          drawCardBox(ctx, lx, curY, colW, pH, 20);
+          rrPath(ctx, lx, curY, 10, pH, 6);
+          ctx.fillStyle = '#A31621';
+          ctx.fill();
+
+          const px = lx + 26;
+          const pw = colW - 44;
+
+          ctx.fillStyle = '#111827';
+          ctx.font = `700 19px ${FONT}`;
+          const msTxt = isBn
+            ? `সেশন ${toBn(state.session)} লক্ষ্য (${toBn(state.daysLeft)} দিন): ৳ ৫,০০,০০০`
+            : `Session ${state.session} Goal (${state.daysLeft}d left): ৳ 5,00,000`;
+          ctx.fillText(msTxt, px, curY + 30);
+
+          ctx.textAlign = 'right';
+          ctx.fillStyle = '#A31621';
+          ctx.font = `800 19px ${FONT}`;
+          ctx.fillText(isBn ? `${toBn(m.sessionPct)}% সম্পন্ন` : `${m.sessionPct}% Funded`, px + pw, curY + 30);
+          ctx.textAlign = 'left';
+
+          const by = curY + 42, bh = 16;
+          rrPath(ctx, px, by, pw, bh, 8);
+          ctx.fillStyle = '#E5E7EB';
+          ctx.fill();
+          if (m.sessionPct > 0) {
+            rrPath(ctx, px, by, Math.max(16, (pw * m.sessionPct) / 100), bh, 8);
+            ctx.fillStyle = '#A31621';
+            ctx.fill();
+          }
+
+          ctx.fillStyle = '#111827';
+          ctx.font = `800 18px ${FONT}`;
+          ctx.fillText((isBn ? 'সংগৃহীত: ' : 'Raised: ') + fmtBDT(m.totalRaised, isBn), px, curY + 84);
+
+          ctx.textAlign = 'right';
+          ctx.fillStyle = '#B45309';
+          ctx.font = `700 18px ${FONT}`;
+          ctx.fillText(
+            m.sessionLeft === 0
+              ? (isBn ? 'সেশন সম্পন্ন ✓' : 'Session Funded ✓')
+              : (isBn ? 'বাকি: ' : 'Left: ') + fmtBDT(m.sessionLeft, isBn),
+            px + pw, curY + 84
+          );
+          ctx.textAlign = 'left';
+
+          ctx.fillStyle = '#4B5563';
+          ctx.font = `600 15.5px ${FONT}`;
+          const subStr = isBn
+            ? `দেশ: ${fmtBDT(state.localRaised, true)} • GoFundMe: ${currSym}${toBn(state.gfmRaised)} • পরিবার ৬০+ লক্ষ খরচ করেছে`
+            : `BD: ${fmtBDT(state.localRaised, false)} • GoFundMe: ${currSym}${state.gfmRaised} • Family spent 60+ Lakh`;
+          ctx.fillText(subStr, px, curY + 109);
+
+          curY += pH + 14;
+        } else {
+          ctx.fillStyle = '#111827';
+          ctx.font = `700 23px ${FONT}`;
+          ctx.fillText(isBn ? 'নিচের মাধ্যমে সহযোগিতা পাঠাতে পারেন' : 'You can contribute through the following', lx, curY + 30);
+          curY += 48;
+        }
+
+        const bankH = state.showProgress ? 200 : 234;
+        drawCardBox(ctx, lx, curY, colW, bankH, 24);
+        const bx = lx + 28;
+        ctx.fillStyle = '#0F172A';
+        ctx.font = `800 25px ${FONT}`;
+        const bt = isBn ? 'ব্যাংক ট্রান্সফার ' : 'Bank Transfer ';
+        ctx.fillText(bt, bx, curY + 42);
+        const btw = ctx.measureText(bt).width;
+        ctx.font = `500 19px ${FONT}`;
+        ctx.fillStyle = '#374151';
+        ctx.fillText(isBn ? '(বাংলাদেশ)' : '(Bangladesh)', bx + btw, curY + 42);
+
+        const rowGap = state.showProgress ? 29 : 34;
+        let ry = curY + (state.showProgress ? 78 : 88);
+        const rows = [
+          [isBn ? 'অ্যাকাউন্ট নম্বর:' : 'Account Number:', '3011440057416', '#A31621', true],
+          [isBn ? 'অ্যাকাউন্ট হোল্ডার:' : 'Account Holder:', 'Imam Mahadi Hasan', '#A31621', true],
+          [isBn ? 'ব্যাংক:' : 'Bank:', 'Eastern Bank PLC', '#111827', false],
+          [isBn ? 'শাখা:' : 'Branch:', 'Rajshahi', '#111827', false],
+          [isBn ? 'রাউটিং নম্বর:' : 'Routing Number:', '095811938', '#111827', true]
+        ];
+        rows.forEach(([k, v, col, bold]) => {
+          ctx.fillStyle = '#374151';
+          ctx.font = `600 18.5px ${FONT}`;
+          ctx.fillText(k, bx, ry);
+          ctx.fillStyle = col;
+          ctx.font = `${bold ? 800 : 600} 19.5px ${FONT}`;
+          ctx.fillText(v, bx + 178, ry);
+          ry += rowGap;
+        });
+
+        curY += bankH + 14;
+
+        const bkH = state.showProgress ? 132 : 154;
+        drawCardBox(ctx, lx, curY, colW, bkH, 24);
+        ctx.fillStyle = '#0F172A';
+        ctx.font = `800 25px ${FONT}`;
+        ctx.fillText('bKash ', bx, curY + 40);
+        const bkw = ctx.measureText('bKash ').width;
+        ctx.font = `500 18px ${FONT}`;
+        ctx.fillStyle = '#374151';
+        ctx.fillText(isBn ? '(পার্সোনাল - বাংলাদেশ)' : '(Personal Acc. Number - Bangladesh)', bx + bkw, curY + 40);
+
+        ctx.fillStyle = '#374151';
+        ctx.font = `600 19px ${FONT}`;
+        ctx.fillText(isBn ? 'বিকাশ নম্বর:' : 'bKash Number:', bx, curY + (state.showProgress ? 84 : 94));
+        ctx.fillStyle = '#A31621';
+        ctx.font = `900 32px ${FONT}`;
+        ctx.fillText('01515608340', bx + 162, curY + (state.showProgress ? 87 : 97));
+
+        ctx.fillStyle = '#4B5563';
+        ctx.font = `500 15.5px ${FONT}`;
+        ctx.fillText(
+          isBn ? 'বিকাশ অ্যাপ বা *247# ডায়াল করে Send Money অপশনে পাঠান' : 'Send via the bKash app or dial *247# using the Send Money option',
+          bx, curY + bkH - 18
+        );
+
+        const botY = 852;
+        const botH = 236;
+
+        drawCardBox(ctx, lx, botY, colW, botH, 24);
+        ctx.fillStyle = '#0F172A';
+        ctx.font = `800 26px ${FONT}`;
+        ctx.fillText('GoFundMe', bx, botY + 44);
+        const gfw = ctx.measureText('GoFundMe ').width;
+        ctx.font = `500 17.5px ${FONT}`;
+        ctx.fillStyle = '#374151';
+        ctx.fillText(isBn ? '(বিদেশ থেকে)' : '(International Donations)', bx + gfw, botY + 44);
+
+        ctx.fillStyle = '#374151';
+        ctx.font = `500 16.5px ${FONT}`;
+        ctx.fillText(isBn ? 'যেকোনো দেশ থেকে নিরাপদে ডোনেট করুন:' : 'Donate securely from anywhere. Scan QR or visit', bx, botY + 78);
+
+        rrPath(ctx, bx, botY + 96, 368, 42, 21);
+        ctx.fillStyle = '#0F0F0F';
+        ctx.fill();
+        ctx.fillStyle = '#FFFFFF';
+        ctx.font = `700 13.5px ${FONT}`;
+        ctx.textBaseline = 'middle';
+        ctx.fillText(GFM_SHORT, bx + 14, botY + 118);
+        ctx.textBaseline = 'alphabetic';
+
+        ctx.fillStyle = '#4B5563';
+        ctx.font = `500 14px ${FONT}`;
+        wrapCanvasText(
+          ctx,
+          isBn ? '***মেডিকেল রিপোর্ট ও বিস্তারিত GoFundMe পেজে রয়েছে' : '***Medical documentation & treatment details available on GoFundMe',
+          bx, botY + 168, 366, 20, 2
+        );
+
+        if (qrImgObj.complete && qrImgObj.naturalWidth > 0) {
+          ctx.drawImage(qrImgObj, lx + colW - 166, botY + 36, 146, 154);
+        }
+
+        const rx = 664;
+        const rW = W - rx - 64;
+        drawCardBox(ctx, rx, botY, rW, botH, 24);
+        const rix = rx + 30;
+        const riw = rW - 60;
+
+        ctx.fillStyle = '#0F172A';
+        ctx.font = `700 22px ${FONT}`;
+        ctx.fillText(isBn ? 'যোগাযোগ ও লেনদেন নিশ্চিতকরণ' : 'Contact Person & Transaction Confirmation', rix, botY + 46);
+
+        ctx.fillStyle = '#A31621';
+        ctx.font = `800 21px ${FONT}`;
+        ctx.fillText('Md. Saddam Hossain (H-23)', rix, botY + 84);
+        ctx.fillText('WhatsApp: +8801521111532', rix, botY + 116);
+        ctx.fillText('sh20nov@gmail.com', rix, botY + 146);
+
+        ctx.fillStyle = '#374151';
+        ctx.font = `500 15.5px ${FONT}`;
+        wrapCanvasText(
+          ctx,
+          isBn
+            ? '***ব্যাংক বা বিকাশে পাঠানোর পর অনুগ্রহ করে লেনদেনের তথ্য শেয়ার করবেন। আপনার প্রতিটি সহযোগিতা ও শেয়ার অমূল্য।'
+            : '***For bank & bKash donation, please share your transaction details for acknowledgement. Every contribution & share makes a difference.',
+          rix, botY + 180, riw, 22, 3
+        );
+
+        const fY = 1122;
+        ctx.fillStyle = '#0A0A0A';
+        ctx.fillRect(0, fY, W, H - fY);
+
+        ctx.textAlign = 'center';
+        ctx.fillStyle = '#FFFFFF';
+        ctx.font = `700 24px ${FONT}`;
+        ctx.fillText(
+          isBn
+            ? 'মোঃ বজলুর রশিদ (বয়স-৭২), পিতা — ইমাম মাহাদী হাসান (ব্যাচ H-23)-এর চিকিৎসার জন্য সহযোগিতা'
+            : 'Contribution for MD. BAZLUR RASHID (Age-72), father of IMAM MAHADI HASAN (Batch H-23)',
+          W / 2, fY + 60
+        );
+
+        ctx.fillStyle = '#DC2626';
+        ctx.font = `900 32px ${FONT}`;
+        ctx.fillText(
+          isBn
+            ? 'মোট লক্ষ্য: ২০,০০,০০০ টাকা (২০ লক্ষ) • আনুমানিক USD 16,050'
+            : 'Funding Target: BDT 20,00,000 (20 Lakh) • Approx. USD 16,050',
+          W / 2, fY + 112
+        );
+        ctx.textAlign = 'left';
+
+        const a = document.createElement('a');
+        a.download = `bazlur-rashid-poster-s${state.session}-${state.lang}.png`;
+        a.href = canvas.toDataURL('image/png');
+        a.click();
+        showToast(isBn ? 'HD PNG পোস্টার সেভ হয়েছে ✓' : 'HD PNG Poster Saved ✓');
+      }
+
+      // Fetch live shared progress.json on page load
+      async function loadLiveProgress() {
+        try {
+          const res = await fetch('./progress.json?v=' + Date.now(), { cache: 'no-store' });
+          if (!res.ok) return;
+          const data = await res.json();
+          if (typeof data.localRaised === 'number') state.localRaised = data.localRaised;
+          if (typeof data.gfmRaised === 'number') state.gfmRaised = data.gfmRaised;
+          if (data.gfmCurr) state.gfmCurr = data.gfmCurr;
+          if (typeof data.fxRate === 'number') state.fxRate = data.fxRate;
+          if (typeof data.session === 'number') state.session = data.session;
+          if (typeof data.daysLeft === 'number') state.daysLeft = data.daysLeft;
+          if (typeof data.showProgress === 'boolean') state.showProgress = data.showProgress;
+          if (data.updatedAt) state.updatedAt = data.updatedAt;
+          syncInputsFromState();
+          renderUI();
+        } catch (e) {}
+      }
+
+      // Events
+      document.querySelectorAll('[data-lang]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          state.lang = btn.dataset.lang;
+          syncInputsFromState();
+          renderUI();
+        });
+      });
+
+      el('btnToggleAdmin').addEventListener('click', () => {
+        el('adminDrawer').classList.toggle('hidden');
+      });
+
+      el('showProgressToggle').addEventListener('change', (e) => {
+        state.showProgress = e.target.checked;
+        renderUI();
+      });
+
+      el('inLocal').addEventListener('input', (e) => {
+        state.localRaised = Math.max(0, Number(e.target.value) || 0);
+        renderUI();
+      });
+      el('inGfm').addEventListener('input', (e) => {
+        state.gfmRaised = Math.max(0, Number(e.target.value) || 0);
+        renderUI();
+      });
+      el('inCurr').addEventListener('change', (e) => {
+        state.gfmCurr = e.target.value;
+        state.fxRate = state.gfmCurr === 'AUD' ? 78 : 120;
+        el('inFx').value = state.fxRate;
+        renderUI();
+      });
+      el('inFx').addEventListener('input', (e) => {
+        state.fxRate = Math.max(1, Number(e.target.value) || 78);
+        renderUI();
+      });
+      el('inSession').addEventListener('change', (e) => {
+        state.session = Number(e.target.value) || 1;
+        renderUI();
+      });
+      el('inDays').addEventListener('input', (e) => {
+        state.daysLeft = Math.max(0, Number(e.target.value) || 0);
+        renderUI();
+      });
+
+      el('btnCopyJson').addEventListener('click', (e) => {
+        const payload = JSON.stringify({
+          localRaised: state.localRaised,
+          gfmRaised: state.gfmRaised,
+          gfmCurr: state.gfmCurr,
+          fxRate: state.fxRate,
+          session: state.session,
+          daysLeft: state.daysLeft,
+          showProgress: state.showProgress,
+          updatedAt: new Date().toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' })
+        }, null, 2);
+        copyText(payload, e.currentTarget);
+      });
+
+      document.querySelectorAll('[data-copy]').forEach((btn) => {
+        btn.addEventListener('click', () => copyText(btn.dataset.copy, btn));
+      });
+
+      document.querySelectorAll('[data-copy-all-bank]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const full = `Account Number: 3011440057416\nAccount Holder: Imam Mahadi Hasan\nBank: Eastern Bank PLC\nBranch: Rajshahi\nRouting Number: 095811938`;
+          copyText(full, btn);
+        });
+      });
+
+      document.querySelectorAll('#pledgeChips .pledge-chip').forEach((chip) => {
+        chip.addEventListener('click', () => {
+          document.querySelectorAll('#pledgeChips .pledge-chip').forEach((c) => c.classList.remove('active'));
+          chip.classList.add('active');
+          state.selectedPledgeAmt = Number(chip.dataset.amt);
+          state.selectedPledgeCur = chip.dataset.cur;
+          renderUI();
+        });
+      });
+
+      el('btnZoomQr').addEventListener('click', () => {
+        el('qrModal').classList.remove('hidden');
+        el('qrModal').classList.add('flex');
+      });
+      el('btnCloseQrModal').addEventListener('click', () => {
+        el('qrModal').classList.add('hidden');
+        el('qrModal').classList.remove('flex');
+      });
+      el('qrModal').addEventListener('click', (e) => {
+        if (e.target === el('qrModal')) {
+          el('qrModal').classList.add('hidden');
+          el('qrModal').classList.remove('flex');
+        }
+      });
+
+      el('btnShareNative').addEventListener('click', async () => {
+        if (navigator.share) {
+          try {
+            await navigator.share({
+              title: 'Together We Can Fight Cancer — MD. BAZLUR RASHID',
+              text: 'Support Md. Bazlur Rashid (Age 72) for liver cancer treatment (Batch H-23).',
+              url: LIVE_URL
+            });
+            return;
+          } catch (e) {}
+        }
+        copyText(LIVE_URL);
+      });
+
+      el('btnCopyShare').addEventListener('click', () => copyText(buildShareMessage()));
+      el('btnDownloadPng').addEventListener('click', exportPosterPng);
+
+      // Open admin drawer automatically if ?admin=1
+      if (new URLSearchParams(window.location.search).get('admin') === '1') {
+        el('adminDrawer').classList.remove('hidden');
+      }
+
+      syncInputsFromState();
+      renderUI();
+      loadLiveProgress();
+    })();
+  </script>
+</body>
+</html>
