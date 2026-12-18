@@ -429,70 +429,6 @@
       </footer>
     </article>
 
-    <!-- Subtle Admin Controls Footer (for Batch H-23 coordinators) -->
-    <div class="text-center space-y-3 pt-1">
-      <button id="btnToggleAdmin" type="button" class="text-xs font-medium text-neutral-500 hover:text-neutral-800 underline cursor-pointer bg-transparent border-0">
-        Organizer Tools: Preview Progress / Export Custom PNG
-      </button>
-
-      <div id="adminDrawer" class="hidden text-left bg-white border border-neutral-200 rounded-xl p-4 space-y-3 shadow-sm">
-        <div class="flex flex-wrap items-center justify-between gap-2 pb-2 border-b border-neutral-200">
-          <div>
-            <h2 class="text-sm font-bold text-neutral-900">Organizer Preview &amp; Live Update</h2>
-            <p class="text-xs text-neutral-600">Preview updated figures below to export a fresh PNG, or update <code class="font-mono bg-neutral-100 px-1 rounded">progress.json</code> on GitHub so all visitors see the new numbers live.</p>
-          </div>
-          <a href="https://github.com/shmbd/bazlur-rashid-fund/edit/main/progress.json"
-             target="_blank" rel="noopener noreferrer"
-             class="toolbar-btn primary">
-            Update Live progress.json on GitHub ↗
-          </a>
-        </div>
-
-        <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-6 gap-2.5">
-          <div>
-            <label class="block text-xs text-neutral-600 mb-1" for="inLocal">Local BD (৳)</label>
-            <input id="inLocal" type="number" min="0" step="1000" value="200000" class="ctrl-input" />
-          </div>
-          <div>
-            <label class="block text-xs text-neutral-600 mb-1" for="inGfm">GoFundMe ($)</label>
-            <input id="inGfm" type="number" min="0" step="10" value="100" class="ctrl-input" />
-          </div>
-          <div>
-            <label class="block text-xs text-neutral-600 mb-1" for="inCurr">Currency</label>
-            <select id="inCurr" class="ctrl-input">
-              <option value="AUD" selected>AUD (A$)</option>
-              <option value="USD">USD ($)</option>
-            </select>
-          </div>
-          <div>
-            <label class="block text-xs text-neutral-600 mb-1" for="inFx">Rate (৳ / 1$)</label>
-            <input id="inFx" type="number" min="1" step="1" value="78" class="ctrl-input" />
-          </div>
-          <div>
-            <label class="block text-xs text-neutral-600 mb-1" for="inSession">Session #</label>
-            <select id="inSession" class="ctrl-input">
-              <option value="1" selected>Session 1 (5L)</option>
-              <option value="2">Session 2 (10L)</option>
-              <option value="3">Session 3 (15L)</option>
-              <option value="4">Session 4 (20L)</option>
-            </select>
-          </div>
-          <div>
-            <label class="block text-xs text-neutral-600 mb-1" for="inDays">Days Left</label>
-            <input id="inDays" type="number" min="0" step="1" value="21" class="ctrl-input" />
-          </div>
-        </div>
-
-        <div class="flex flex-wrap items-center justify-between gap-2 pt-1">
-          <label class="inline-flex items-center gap-2 text-xs font-medium text-neutral-700 cursor-pointer select-none">
-            <input id="showProgressToggle" type="checkbox" checked class="w-4 h-4 accent-[#a31621]" />
-            <span>Show live progress bar on poster &amp; PNG</span>
-          </label>
-          <button id="btnCopyJson" type="button" class="copy-pill">📋 Copy progress.json</button>
-        </div>
-      </div>
-    </div>
-
     <!-- Toast -->
     <div id="toast" class="fixed bottom-5 right-5 z-50 px-4 py-2.5 rounded-xl bg-neutral-950 text-white text-xs font-semibold shadow-xl border border-white/15 opacity-0 pointer-events-none transition-opacity duration-200">
       Copied!
@@ -583,14 +519,7 @@
         };
       }
 
-      function syncInputsFromState() {
-        el('inLocal').value = state.localRaised;
-        el('inGfm').value = state.gfmRaised;
-        el('inCurr').value = state.gfmCurr;
-        el('inFx').value = state.fxRate;
-        el('inSession').value = String(state.session);
-        el('inDays').value = state.daysLeft;
-        el('showProgressToggle').checked = state.showProgress;
+      function syncLangButtons() {
         document.querySelectorAll('[data-lang]').forEach((b) => {
           b.classList.toggle('active', b.dataset.lang === state.lang);
         });
@@ -1152,7 +1081,7 @@ WhatsApp: +8801521111532 | Email: sh20nov@gmail.com`;
           if (typeof data.daysLeft === 'number') state.daysLeft = data.daysLeft;
           if (typeof data.showProgress === 'boolean') state.showProgress = data.showProgress;
           if (data.updatedAt) state.updatedAt = data.updatedAt;
-          syncInputsFromState();
+          syncLangButtons();
           renderUI();
         } catch (e) {}
       }
@@ -1161,59 +1090,9 @@ WhatsApp: +8801521111532 | Email: sh20nov@gmail.com`;
       document.querySelectorAll('[data-lang]').forEach((btn) => {
         btn.addEventListener('click', () => {
           state.lang = btn.dataset.lang;
-          syncInputsFromState();
+          syncLangButtons();
           renderUI();
         });
-      });
-
-      el('btnToggleAdmin').addEventListener('click', () => {
-        el('adminDrawer').classList.toggle('hidden');
-      });
-
-      el('showProgressToggle').addEventListener('change', (e) => {
-        state.showProgress = e.target.checked;
-        renderUI();
-      });
-
-      el('inLocal').addEventListener('input', (e) => {
-        state.localRaised = Math.max(0, Number(e.target.value) || 0);
-        renderUI();
-      });
-      el('inGfm').addEventListener('input', (e) => {
-        state.gfmRaised = Math.max(0, Number(e.target.value) || 0);
-        renderUI();
-      });
-      el('inCurr').addEventListener('change', (e) => {
-        state.gfmCurr = e.target.value;
-        state.fxRate = state.gfmCurr === 'AUD' ? 78 : 120;
-        el('inFx').value = state.fxRate;
-        renderUI();
-      });
-      el('inFx').addEventListener('input', (e) => {
-        state.fxRate = Math.max(1, Number(e.target.value) || 78);
-        renderUI();
-      });
-      el('inSession').addEventListener('change', (e) => {
-        state.session = Number(e.target.value) || 1;
-        renderUI();
-      });
-      el('inDays').addEventListener('input', (e) => {
-        state.daysLeft = Math.max(0, Number(e.target.value) || 0);
-        renderUI();
-      });
-
-      el('btnCopyJson').addEventListener('click', (e) => {
-        const payload = JSON.stringify({
-          localRaised: state.localRaised,
-          gfmRaised: state.gfmRaised,
-          gfmCurr: state.gfmCurr,
-          fxRate: state.fxRate,
-          session: state.session,
-          daysLeft: state.daysLeft,
-          showProgress: state.showProgress,
-          updatedAt: new Date().toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' })
-        }, null, 2);
-        copyText(payload, e.currentTarget);
       });
 
       document.querySelectorAll('[data-copy]').forEach((btn) => {
@@ -1269,12 +1148,7 @@ WhatsApp: +8801521111532 | Email: sh20nov@gmail.com`;
       el('btnCopyShare').addEventListener('click', () => copyText(buildShareMessage()));
       el('btnDownloadPng').addEventListener('click', exportPosterPng);
 
-      // Open admin drawer automatically if ?admin=1
-      if (new URLSearchParams(window.location.search).get('admin') === '1') {
-        el('adminDrawer').classList.remove('hidden');
-      }
-
-      syncInputsFromState();
+      syncLangButtons();
       renderUI();
       loadLiveProgress();
     })();
